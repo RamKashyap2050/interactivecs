@@ -8,6 +8,7 @@ const NavBar = () => {
     { name: 'Data Structures & Algorithms', path: '/dsa' },
     { name: 'System Design', path: '/system-design' },
     { name: 'Databases', path: '/databases' },
+    { name: 'Networking', path: '/networking' },
     { name: 'Case Studies', path: '/case-studies' }
   ];
 
@@ -30,8 +31,7 @@ const NavBar = () => {
                   key={item.name}
                   to={item.path}
                   className={({ isActive }) =>
-                    `relative px-3 py-2 rounded-md text-sm font-space font-medium transition-colors ${
-                      isActive ? 'text-white' : 'text-gray-400 hover:text-white hover:bg-white/5'
+                    `relative px-3 py-2 rounded-md text-sm font-space font-medium transition-colors ${isActive ? 'text-white' : 'text-gray-400 hover:text-white hover:bg-white/5'
                     }`
                   }
                 >

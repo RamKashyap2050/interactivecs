@@ -12,7 +12,7 @@ import DatabasesHome from './pages/DatabasesHome';
 import SQLModule from './pages/SQLModule';
 import NoSQLModule from './pages/NoSQLModule';
 import GraphDBModule from './pages/GraphDBModule';
-
+import NetworkingModule from './pages/NetworkingModule';
 function App() {
   return (
     <Router>
@@ -31,6 +31,7 @@ function App() {
           <Route path="/case-study/:slug" element={<CaseStudyDetail />} />
           <Route path="/algorithm/:slug" element={<AlgorithmDetail />} />
           <Route path="/topic/:slug" element={<AlgorithmDetail />} />
+          <Route path="/networking" element={<NetworkingModule />} />
         </Routes>
       </div>
     </Router>
